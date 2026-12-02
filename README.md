@@ -5,6 +5,20 @@
 > ⚠️ **경고: 테스트넷 전용, 금전적 가치 없음.**
 > 이 프로젝트의 모든 토큰은 학습·시연용이며 실제 채권·예금·금융상품이 아닙니다. 메인넷에 배포하지 마세요.
 
+## 시작하기
+
+필요 환경(준비물): Node.js 22 이상, npm
+
+```bash
+git clone https://github.com/Skektlqtodi/mock-token.git
+cd mock-token
+npm install
+npx hardhat test
+```
+
+- `npm run compile` / `npm test` / `npm run node`(로컬 노드 실행)도 쓸 수 있습니다.
+- Sepolia에 배포하려면 `.env.example`을 `.env`로 복사해 값을 채우세요. 값이 비어 있으면 sepolia 네트워크 설정이 빠지고, 로컬 테스트는 그대로 돌아갑니다. `.env`는 절대 커밋하지 마세요.
+
 ## 시연 시나리오 (8단계 요약)
 
 1. **배포**: BondToken, MockDepositToken, DvP 컨트랙트를 로컬 또는 Sepolia에 배포
@@ -24,6 +38,8 @@ mock-token/
 ├── test/          # JavaScript 테스트 (성공/실패 케이스)
 ├── scripts/       # 배포·시연 스크립트
 ├── docs/          # 문서
+├── .github/workflows/test.yml  # CI: compile + test
+├── hardhat.config.js
 ├── .env.example   # 환경변수 예시 (SEPOLIA_RPC_URL, PRIVATE_KEY)
 ├── CLAUDE.md      # 프로젝트 규칙
 └── README.md
