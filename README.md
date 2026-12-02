@@ -7,7 +7,7 @@
 
 ## 시작하기
 
-필요 환경: Node.js 20 이상, npm
+필요 환경(준비물): Node.js 22 이상, npm
 
 ```bash
 git clone https://github.com/Skektlqtodi/mock-token.git
